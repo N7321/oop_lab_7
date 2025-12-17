@@ -1,0 +1,2 @@
+/usr/bin/ar qc liblab_07_lib.a CMakeFiles/lab_07_lib.dir/src/Druid.cpp.o CMakeFiles/lab_07_lib.dir/src/Editor.cpp.o CMakeFiles/lab_07_lib.dir/src/NPC.cpp.o CMakeFiles/lab_07_lib.dir/src/NPCFactory.cpp.o CMakeFiles/lab_07_lib.dir/src/Observer.cpp.o CMakeFiles/lab_07_lib.dir/src/Orc.cpp.o CMakeFiles/lab_07_lib.dir/src/SlaveTrader.cpp.o
+/usr/bin/ranlib liblab_07_lib.a

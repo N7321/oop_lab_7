@@ -1,0 +1,19 @@
+{
+    "name": "C++ MAI Lecture Examples",
+    "dockerFile": "Dockerfile",
+    "context": "..",
+    "appPort": [],
+    "extensions": [
+        "ms-vscode.cpptools",
+        "vscode.cpptools-extension-pack",
+        "ms-vscode.cmake-tools",
+        "llvm-vs-code-extensions.vscode-clangd"
+    ],
+    "settings": {
+        "terminal.integrated.shell.linux": "/bin/bash",
+        "cmake.configureSettings": {
+            "CMAKE_CXX_STANDARD": "20"
+        }
+    },
+    "postCreateCommand": "g++ --version && echo 'C++20 should be supported'"
+}

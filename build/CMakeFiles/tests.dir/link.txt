@@ -1,0 +1,1 @@
+/usr/local/bin/c++  -Werror=maybe-uninitialized CMakeFiles/tests.dir/test/Gtests.cpp.o -o tests  liblab_07_lib.a lib/libgtest_main.a lib/libgtest.a 

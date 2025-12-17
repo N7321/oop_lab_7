@@ -1,0 +1,1 @@
+/usr/local/bin/c++  -Werror=maybe-uninitialized CMakeFiles/lab_07_exe.dir/main.cpp.o -o lab_07_exe  liblab_07_lib.a 
